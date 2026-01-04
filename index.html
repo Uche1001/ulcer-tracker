@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ulcer Care Tracker</title>
+
+  <!-- Link to CSS file -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#2e7d32">
+</head>
+<body>
+
+  <h1>Ulcer Care Tracker</h1>
+
+  <div class="card">
+    <h2>&#x1F37D; Foods to Eat</h2>
+    <ul id="safeFoods"></ul>
+  </div>
+
+  <div class="card">
+    <h2>&#x1F6AB Foods to Avoid</h2>
+    <ul id="avoidFoods"></ul>
+  </div>
+
+  <!-- Food Search -->
+   <div class="card">
+    <h2>&#x1F50D; Food Search</h2>
+    <input type="text" id="foodInput" placeholder="Enter food name" list="foodSuggestions">
+    <datalist id="foodSuggestions"></datalist>
+    <button onclick="checkFood()">Check Food</button>
+    <p id="foodResult"></p>
+   </div>
+
+  <!-- Meal Time Reminder!!-->
+   <div class="card">
+    <h2>&#x23F0; Meal Time Reminder</h2>
+    <input time="time" id="mealTime" placeholder="Select time">
+    <button onclick="setReminder()">Set Reminder</button>
+    <p id="reminderMsg"></p>
+   </div>
+
+   <!--Symptom log-->
+   <div class="card">
+    <h2>&#x1F4CB; Daily Symptom Log</h2>
+    <select id="painLevel">
+      <option value="">Select pain level</option>
+      <option value="Low">Low</option>
+      <option value="Medium">Medium</option>
+      <option value="High">High</option>
+    </select>
+    <button onclick="logSymptom()">Save</button>
+    <p id="logMsg"></p>
+   </div>
+
+   <!-- Add custom food -->
+    <div class="card">
+      <h2>&#x2795; Add Custom Food</h2>
+
+      <input type="text" id="customFood" placeholder="Food name">
+
+      <select id="foodType">
+        <option value="">Select food type</option>
+        <option value="safe">Safe food</option>
+        <option value="avoid">Avoid food</option>
+      </select>
+
+      <button onclick="addCustomFood()">Add Food</button>
+      <p id="customMsg"></p>
+    </div>
+
+    <!-- Custom foods list -->
+    <div class="card">
+      <h2>&#x1F5D1;&#xFE0F; Custom Foods</h2>
+      <ul id="customFoodList"></ul>
+    </div>
+
+   <footer>
+    &#x26A0;&#xFE0F; This app is mainly for support and not a medical diagnosis. 
+   </footer>
+
+
+  <!-- Link to JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
